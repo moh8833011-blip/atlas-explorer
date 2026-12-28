@@ -1,0 +1,481 @@
+[
+  {
+    "id": 1,
+    "slug": "santorini",
+    "name": "Santorini",
+    "country": "Greece",
+    "region": "Europe",
+    "categories": ["Beach", "Culture"],
+    "tags": ["Sunset", "Sailing", "Wine"],
+    "tagline": "White villages stitched along the rim of a drowned volcano",
+    "summary": "Cliffside villages, black-sand beaches and the most photographed sunset in the Aegean.",
+    "price": 1240,
+    "duration": 6,
+    "rating": 4.9,
+    "reviews": 412,
+    "bestTime": "May to October",
+    "currency": "Euro",
+    "language": "Greek",
+    "lat": 36.3932,
+    "lng": 25.4615,
+    "featured": true,
+    "images": ["/images/santorini-1.jpg", "/images/santorini-2.jpg", "/images/santorini-3.jpg", "/images/santorini-4.jpg", "/images/santorini-5.jpg"],
+    "description": [
+      "Santorini is what is left of a volcano that blew itself apart four thousand years ago. The sea flooded the crater, and villages were built along the cliffs that remain: white cubes, blue domes and narrow paths that end in nothing but air and water.",
+      "Days here move slowly. Mornings belong to the caldera walk between Fira and Oia, afternoons to black-sand beaches at Perissa and Kamari, and evenings to a table on a terrace watching the sun drop behind the volcano.",
+      "Come for the view, stay for the wine. The island's volcanic soil gives Assyrtiko grapes a sharp, salty edge you will not find anywhere else in Greece."
+    ],
+    "highlights": [
+      "Walk the ten-kilometre caldera path from Fira to Oia",
+      "Sunset over the caldera from Oia's castle ruins",
+      "Swim in the hot springs off Palea Kameni",
+      "Wine tasting at a clifftop winery in Pyrgos",
+      "Sail the caldera on a wooden kaiki"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Arrive in Fira", "text": "Check in, then take the old donkey path down to the port for a first look at the caldera from sea level." },
+      { "day": 2, "title": "Fira to Oia on foot", "text": "The classic clifftop walk, with stops at Imerovigli and Skaros rock. Finish in Oia for sunset." },
+      { "day": 3, "title": "Volcano and hot springs", "text": "A morning boat to Nea Kameni, a walk to the crater rim, then a swim in the warm springs." },
+      { "day": 4, "title": "Beaches and wine", "text": "Black sand at Perissa, lunch by the water, then an afternoon tasting in Pyrgos." }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "kyoto",
+    "name": "Kyoto",
+    "country": "Japan",
+    "region": "Asia",
+    "categories": ["Culture", "City"],
+    "tags": ["Temples", "Gardens", "Food"],
+    "tagline": "A thousand temples, and a city that still keeps their hours",
+    "summary": "Wooden temples, moss gardens and lantern-lit alleys in the old imperial capital.",
+    "price": 1680,
+    "duration": 7,
+    "rating": 4.8,
+    "reviews": 689,
+    "bestTime": "March to May, October to November",
+    "currency": "Yen",
+    "language": "Japanese",
+    "lat": 35.0116,
+    "lng": 135.7681,
+    "featured": true,
+    "images": ["/images/kyoto-1.jpg", "/images/kyoto-2.jpg", "/images/kyoto-3.jpg", "/images/kyoto-4.jpg"],
+    "description": [
+      "Kyoto was the capital of Japan for more than a thousand years, and it still behaves like one. The city is arranged around gardens and temple gates rather than towers, and the old trades are still on the same streets.",
+      "The pleasure of Kyoto is in the early hours. Walk the stone path up to Kiyomizu-dera before the shops open, or stand in the vermilion tunnels of Fushimi Inari at dawn, and the city belongs to you.",
+      "In the evening the light goes amber along the Kamo river, and the restaurants in Pontocho fill up with people who have been doing this for generations."
+    ],
+    "highlights": [
+      "The torii tunnels of Fushimi Inari at sunrise",
+      "Golden Pavilion reflected in its pond",
+      "Arashiyama bamboo grove and the river boats",
+      "Nishiki market for pickles, knives and tofu",
+      "A tea ceremony in a machiya townhouse"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Higashiyama", "text": "Kiyomizu-dera, the Sannenzaka lanes and a slow walk down to Gion in the evening." },
+      { "day": 2, "title": "Golden north", "text": "Kinkaku-ji, Ryoan-ji's rock garden, then lunch in a temple tea house." },
+      { "day": 3, "title": "Arashiyama", "text": "Bamboo grove at opening time, Tenryu-ji garden, and a boat down the Hozu river." },
+      { "day": 4, "title": "Fushimi and sake", "text": "Ten thousand gates in the morning, then the sake breweries of Fushimi in the afternoon." }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "marrakech",
+    "name": "Marrakech",
+    "country": "Morocco",
+    "region": "Africa",
+    "categories": ["Culture", "Desert"],
+    "tags": ["Souks", "Riads", "Food"],
+    "tagline": "A medina that runs on noise, mint tea and bargaining",
+    "summary": "A walled medina of souks and courtyard houses, with the Atlas mountains a day trip away.",
+    "price": 860,
+    "duration": 5,
+    "rating": 4.7,
+    "reviews": 534,
+    "bestTime": "March to May, September to November",
+    "currency": "Dirham",
+    "language": "Arabic, French",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "featured": true,
+    "images": ["/images/marrakech-1.jpg", "/images/marrakech-2.jpg", "/images/marrakech-3.jpg", "/images/marrakech-4.jpg", "/images/marrakech-5.jpg"],
+    "description": [
+      "Marrakech is a city of two halves: the medina, where donkeys still deliver and every alley sells something, and the new town, built by the French with wide boulevards and cafés.",
+      "The medina is the reason to come. Riads hide behind plain doors, opening into tiled courtyards with orange trees. Above the souks, the Koutoubia minaret gives you a bearing whenever the lanes stop making sense.",
+      "At dusk the Jemaa el-Fna fills with food stalls, musicians and storytellers. Order a plate of grilled skewers, sit on a bench, and let the noise do the rest."
+    ],
+    "highlights": [
+      "Jemaa el-Fna at dusk, when the food stalls light up",
+      "The Bahia palace and its painted ceilings",
+      "Haggling for leather in the tanneries",
+      "A day trip to the Atlas mountains and Imlil",
+      "Mint tea on a riad rooftop at sunset"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Medina first", "text": "Koutoubia, the Jemaa el-Fna, and a first wander through the souks with no destination." },
+      { "day": 2, "title": "Palaces and gardens", "text": "Bahia palace in the morning, the Majorelle garden in the afternoon." },
+      { "day": 3, "title": "Atlas day trip", "text": "Drive to Imlil, walk to a Berber village, lunch by the river." },
+      { "day": 4, "title": "Craft and food", "text": "A cooking class in the morning, the tanneries and metalwork souks after." }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "cappadocia",
+    "name": "Cappadocia",
+    "country": "Turkey",
+    "region": "Asia",
+    "categories": ["Adventure", "Culture"],
+    "tags": ["Balloons", "Caves", "Hiking"],
+    "tagline": "A landscape of stone chimneys, with balloons over it at dawn",
+    "summary": "Cave hotels, underground cities and valleys of fairy chimneys in central Anatolia.",
+    "price": 940,
+    "duration": 5,
+    "rating": 4.8,
+    "reviews": 611,
+    "bestTime": "April to June, September to November",
+    "currency": "Lira",
+    "language": "Turkish",
+    "lat": 38.6431,
+    "lng": 34.8289,
+    "featured": true,
+    "images": ["/images/cappadocia-1.jpg", "/images/cappadocia-2.jpg", "/images/cappadocia-3.jpg", "/images/cappadocia-4.jpg", "/images/cappadocia-5.jpg"],
+    "description": [
+      "Millions of years of volcanic ash, wind and rain left Cappadocia with valleys of soft stone pillars, and people have been carving homes, churches and whole cities into them ever since.",
+      "The balloon flights are what brought the crowds, and they are worth the early alarm: a hundred balloons rising over the valleys while the light comes up behind you.",
+      "On the ground, walk the Rose and Red valleys at sunset, climb to Uchisar castle, and go down into the underground city at Kaymakli, where whole communities hid for months."
+    ],
+    "highlights": [
+      "Sunrise balloon flight over Goreme",
+      "Hike the Rose valley to Cavusin",
+      "Underground city of Kaymakli",
+      "Pottery workshop in Avanos",
+      "Dinner in a cave restaurant in Urgup"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Goreme", "text": "Settle into a cave room, then the open air museum and its painted churches." },
+      { "day": 2, "title": "Balloons and valleys", "text": "Flight at dawn, a long sleep, then the Red valley walk at sunset." },
+      { "day": 3, "title": "Underground", "text": "Kaymakli underground city, then Derinkuyu and the Ihlara valley walk." },
+      { "day": 4, "title": "Craft day", "text": "Avanos pottery, a carpet workshop, and a slow evening in Urgup." }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "amalfi-coast",
+    "name": "Amalfi Coast",
+    "country": "Italy",
+    "region": "Europe",
+    "categories": ["Beach", "Culture"],
+    "tags": ["Coast", "Lemon", "Boats"],
+    "tagline": "Lemon groves, painted towns and a road that hangs over the sea",
+    "summary": "Pastel towns stacked above the Tyrrhenian, connected by ferries and a very narrow road.",
+    "price": 1520,
+    "duration": 6,
+    "rating": 4.8,
+    "reviews": 388,
+    "bestTime": "May to June, September",
+    "currency": "Euro",
+    "language": "Italian",
+    "lat": 40.6340,
+    "lng": 14.6027,
+    "featured": true,
+    "images": ["/images/amalfi-1.jpg", "/images/amalfi-2.jpg", "/images/amalfi-3.jpg", "/images/amalfi-4.jpg"],
+    "description": [
+      "The Amalfi Coast is fifty kilometres of cliffs with towns glued to them. Positano is the postcard, a stack of pastel houses above a grey pebble beach; Amalfi itself is older, with a cathedral up a flight of steps.",
+      "Getting around is part of the experience. Ferries are faster and calmer than the road, and the coastal path from Positano to Praiano takes you through terraces of lemon trees.",
+      "Eat simply: spaghetti with clams, buffalo mozzarella, and a glass of limoncello that is far better here than anywhere it is exported to."
+    ],
+    "highlights": [
+      "Positano at golden hour from the beach",
+      "Path of the Gods walk above the coast",
+      "Boat trip to the Grotta dello Smeraldo",
+      "Lemon terrace lunch in Ravello",
+      "Ferry hopping between the towns"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Positano", "text": "Arrive by ferry, swim at Fornillo, dinner on a terrace above the beach." },
+      { "day": 2, "title": "Path of the Gods", "text": "Bus to Bomerano, walk the ridge path down to Nocelle." },
+      { "day": 3, "title": "Amalfi and Ravello", "text": "Cathedral, paper museum, then up to Ravello's gardens." },
+      { "day": 4, "title": "By boat", "text": "A day on the water: Li Galli islands, the Emerald grotto, a swim stop." }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "bali",
+    "name": "Bali",
+    "country": "Indonesia",
+    "region": "Asia",
+    "categories": ["Beach", "Adventure"],
+    "tags": ["Surf", "Rice terraces", "Temples"],
+    "tagline": "Rice terraces in the morning, surf in the afternoon",
+    "summary": "Temples, terraces and a coastline that suits beginners and experts alike.",
+    "price": 780,
+    "duration": 8,
+    "rating": 4.6,
+    "reviews": 902,
+    "bestTime": "April to October",
+    "currency": "Rupiah",
+    "language": "Indonesian",
+    "lat": -8.4095,
+    "lng": 115.1889,
+    "featured": false,
+    "images": ["/images/bali-1.jpg", "/images/bali-2.jpg", "/images/bali-3.jpg", "/images/bali-4.jpg", "/images/bali-5.jpg"],
+    "description": [
+      "Bali packs a lot into a small island: volcanic mountains in the north, terraced rice fields in the centre, and a ring of surf beaches in the south.",
+      "Ubud is the cultural base, with temples, dance performances and the Tegalalang terraces a short ride away. The south, around Canggu and Uluwatu, is where people go to surf and stay for the sunsets.",
+      "The island is busy, and the traffic is real. Plan around two bases rather than trying to see everything from one, and the days get much easier."
+    ],
+    "highlights": [
+      "Tanah Lot temple at low tide",
+      "Tegalalang rice terraces at sunrise",
+      "Surf lesson at Batu Bolong",
+      "Uluwatu temple and the kecak dance at sunset",
+      "Snorkelling at Amed"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Ubud", "text": "Rice terraces, the monkey forest, and a dance performance in the evening." },
+      { "day": 2, "title": "Temples of the north", "text": "Tirta Empul, Gunung Kawi, and a slow lunch over the terraces." },
+      { "day": 3, "title": "Move south", "text": "Drive to Canggu, an afternoon surf lesson, sunset at the beach bar." },
+      { "day": 4, "title": "Uluwatu", "text": "Cliff temples, a beach day at Padang Padang, kecak at sunset." }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "iceland",
+    "name": "Iceland South Coast",
+    "country": "Iceland",
+    "region": "Europe",
+    "categories": ["Adventure", "Mountains"],
+    "tags": ["Waterfalls", "Glaciers", "Road trip"],
+    "tagline": "Waterfalls, black sand and a road that goes on",
+    "summary": "A drive between waterfalls, glaciers and black beaches, with hot springs at the end of the day.",
+    "price": 1980,
+    "duration": 7,
+    "rating": 4.9,
+    "reviews": 276,
+    "bestTime": "June to September, February for the lights",
+    "currency": "Krona",
+    "language": "Icelandic",
+    "lat": 63.5321,
+    "lng": -19.5114,
+    "featured": true,
+    "images": ["/images/iceland-1.jpg", "/images/iceland-2.jpg", "/images/iceland-3.jpg", "/images/iceland-4.jpg"],
+    "description": [
+      "The south coast is Iceland's greatest hits in a single drive: Skogafoss, Seljalandsfoss, the black sand at Reynisfjara, and the glacier lagoon at Jokulsarlon.",
+      "It is also a landscape that changes quickly. Weather closes roads, and the light in summer never really goes out, which means you can walk to a waterfall at eleven at night with nobody there.",
+      "Base yourself in Vik or Hofn, keep a day spare for weather, and finish each day in a geothermal pool. That is the whole plan."
+    ],
+    "highlights": [
+      "Walk behind the curtain at Seljalandsfoss",
+      "Skogafoss and its 60-metre drop",
+      "Reynisfjara black sand and basalt columns",
+      "Jokulsarlon glacier lagoon and Diamond beach",
+      "A soak at the Secret Lagoon"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Golden Circle", "text": "Thingvellir, Geysir and Gullfoss, then on to the south coast." },
+      { "day": 2, "title": "Waterfalls", "text": "Seljalandsfoss, Skogafoss, and the museum at Skogar." },
+      { "day": 3, "title": "Vik", "text": "Reynisfjara, the sea stacks, and a walk on the cliffs." },
+      { "day": 4, "title": "Glacier country", "text": "Jokulsarlon lagoon, Diamond beach, and a glacier walk if the weather allows." }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "petra",
+    "name": "Petra",
+    "country": "Jordan",
+    "region": "Middle East",
+    "categories": ["Culture", "Desert"],
+    "tags": ["Ruins", "Hiking", "Bedouin"],
+    "tagline": "A city carved into pink stone, reached through a crack in the cliffs",
+    "summary": "The Siq, the Treasury, and a whole Nabataean city behind it, best seen over two days.",
+    "price": 690,
+    "duration": 4,
+    "rating": 4.9,
+    "reviews": 743,
+    "bestTime": "March to May, September to November",
+    "currency": "Dinar",
+    "language": "Arabic",
+    "lat": 30.3285,
+    "lng": 35.4444,
+    "featured": true,
+    "images": ["/images/petra-1.jpg", "/images/petra-2.jpg", "/images/petra-3.jpg", "/images/petra-4.jpg", "/images/petra-5.jpg"],
+    "description": [
+      "You enter Petra on foot, through a gorge less than three metres wide in places, with the rock above you in pink and orange bands. Then the Siq opens and the Treasury is there, cut into the cliff face.",
+      "Most people see the Treasury and turn back. The city continues for kilometres: a Roman theatre, royal tombs, a colonnaded street, and the monastery at the top of eight hundred steps.",
+      "Two days is the honest minimum. Start at opening time to have the Siq to yourself, and come back in the afternoon when the stone turns red."
+    ],
+    "highlights": [
+      "The Siq at opening time, before the crowds",
+      "The Treasury from the opposite cliff",
+      "The monastery climb, 800 steps",
+      "Petra by candlelight, Monday to Wednesday",
+      "A night in Wadi Rum desert camp"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "The Siq and the city", "text": "Enter at opening, Treasury, street of facades, royal tombs, and the theatre." },
+      { "day": 2, "title": "High places", "text": "The monastery climb early, then the High Place of Sacrifice in the afternoon." },
+      { "day": 3, "title": "Little Petra", "text": "A quieter site to the north, then drive to Wadi Rum for the night." }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "dahab",
+    "name": "Dahab",
+    "country": "Egypt",
+    "region": "Africa",
+    "categories": ["Beach", "Adventure"],
+    "tags": ["Diving", "Reef", "Desert"],
+    "tagline": "A diving town where the reef starts at the end of the street",
+    "summary": "Cheap, relaxed and built around the Blue Hole, with the Sinai desert behind it.",
+    "price": 420,
+    "duration": 5,
+    "rating": 4.7,
+    "reviews": 318,
+    "bestTime": "March to May, September to November",
+    "currency": "Egyptian pound",
+    "language": "Arabic",
+    "lat": 28.5091,
+    "lng": 34.5136,
+    "featured": false,
+    "images": ["/images/dahab-1.jpg", "/images/dahab-2.jpg", "/images/dahab-3.jpg", "/images/dahab-4.jpg", "/images/dahab-5.jpg"],
+    "description": [
+      "Dahab is a Bedouin village that turned into a dive town and never got in a hurry about it. The reef is a few metres off the shore, so you can walk in from the beach with a mask and see more fish than most boats take you to.",
+      "The Blue Hole is the famous dive, a coral crater that drops to more than a hundred metres. It is also genuinely dangerous for the wrong diver, so go with a guide and stay inside your certification.",
+      "Between dives there are cafés on cushions by the water, a canyon walk in the desert, and the best cheap food on the Red Sea coast."
+    ],
+    "highlights": [
+      "Snorkel or dive the Blue Hole with a guide",
+      "Ras Abu Galum by camel and boat",
+      "The Coloured Canyon day trip",
+      "Sunrise on the beach with a Bedouin breakfast",
+      "Night dive at the Lighthouse reef"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Settle in", "text": "Check in, snorkel the Lighthouse reef, dinner on the promenade." },
+      { "day": 2, "title": "Blue Hole", "text": "Two guided dives, then the afternoon free on the cushions." },
+      { "day": 3, "title": "Desert", "text": "Canyon walk in the morning, Bedouin lunch, stars at night." },
+      { "day": 4, "title": "Ras Abu Galum", "text": "Camel along the coast, snorkel the coral gardens, boat back." }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "lisbon",
+    "name": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "categories": ["City", "Culture"],
+    "tags": ["Trams", "Tiles", "Seafood"],
+    "tagline": "Seven hills, tiled facades and a river at the end of every street",
+    "summary": "A walkable city of viewpoints, tiled buildings and cheap, excellent seafood.",
+    "price": 880,
+    "duration": 5,
+    "rating": 4.7,
+    "reviews": 456,
+    "bestTime": "March to June, September to October",
+    "currency": "Euro",
+    "language": "Portuguese",
+    "lat": 38.7223,
+    "lng": -9.1393,
+    "featured": false,
+    "images": ["/images/lisbon-1.jpg", "/images/lisbon-2.jpg", "/images/lisbon-3.jpg", "/images/lisbon-4.jpg", "/images/lisbon-5.jpg"],
+    "description": [
+      "Lisbon is built on hills that make no sense until you have walked them, and then it makes perfect sense: every climb ends in a viewpoint over the river.",
+      "The old quarters are close together. Alfama is a maze of stairs and laundry lines below the castle, Bairro Alto fills up late, and Belem has the monastery and the custard tarts.",
+      "Ride the 28 tram once for the sake of it, then walk. Take the ferry to Cacilhas for a cheap lunch with the best view back at the city."
+    ],
+    "highlights": [
+      "Sunset from one of the miradouros in Alfama",
+      "Belem tower and the monastery cloister",
+      "Tram 28 through Graça and the old town",
+      "Pastéis de nata still warm from the oven",
+      "A day trip to Sintra's palaces"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Baixa and Alfama", "text": "Praca do Comercio, the cathedral, and a slow climb through Alfama." },
+      { "day": 2, "title": "Belem", "text": "Monastery in the morning, tower, and tarts at the source." },
+      { "day": 3, "title": "Sintra", "text": "Train out early, Pena palace, Quinta da Regaleira, back for dinner." },
+      { "day": 4, "title": "Across the river", "text": "Ferry to Cacilhas, lunch by the water, sunset at Cristo Rei." }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "banff",
+    "name": "Banff",
+    "country": "Canada",
+    "region": "North America",
+    "categories": ["Mountains", "Adventure"],
+    "tags": ["Lakes", "Hiking", "Wildlife"],
+    "tagline": "Turquoise lakes at the foot of the Rockies",
+    "summary": "Glacier-fed lakes, big mountain walks and a small town in the middle of a national park.",
+    "price": 1740,
+    "duration": 7,
+    "rating": 4.8,
+    "reviews": 231,
+    "bestTime": "June to September, January for skiing",
+    "currency": "Canadian dollar",
+    "language": "English, French",
+    "lat": 51.1784,
+    "lng": -115.5708,
+    "featured": false,
+    "images": ["/images/banff-1.jpg", "/images/banff-2.jpg", "/images/banff-3.jpg", "/images/banff-4.jpg"],
+    "description": [
+      "Banff is a town inside a national park, which means the wilderness starts at the end of the street. Elk walk through the golf course, and the mountains are on every side.",
+      "The lakes are the reason most people come: Moraine Lake and Lake Louise are glacier-fed and an unreal shade of blue in July. Go at six in the morning or take the shuttle, because the car parks fill.",
+      "Beyond the postcards there is real hiking: Sentinel Pass, the Plain of Six Glaciers, and the Sulphur Mountain ridge. Carry bear spray and know how to use it."
+    ],
+    "highlights": [
+      "Moraine Lake at sunrise",
+      "Plain of Six Glaciers tea house walk",
+      "Johnston Canyon in the early morning",
+      "Drive the Icefields Parkway to Jasper",
+      "Soak at the Banff Upper Hot Springs"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Town and hot springs", "text": "Sulphur Mountain gondola, a walk along the Bow river, hot springs in the evening." },
+      { "day": 2, "title": "Lake Louise", "text": "Early start, lakeshore walk, then the tea house trail." },
+      { "day": 3, "title": "Moraine Lake", "text": "Sunrise at the rockpile, canoe in the afternoon." },
+      { "day": 4, "title": "Icefields Parkway", "text": "Drive north to the Columbia icefield, Peyto Lake on the way." }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "queenstown",
+    "name": "Queenstown",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "categories": ["Adventure", "Mountains"],
+    "tags": ["Hiking", "Jet boat", "Wine"],
+    "tagline": "Adventure capital, with a lake and mountains to justify it",
+    "summary": "Bungee, jet boats and alpine walks around a lake at the foot of the Remarkables.",
+    "price": 2100,
+    "duration": 8,
+    "rating": 4.8,
+    "reviews": 194,
+    "bestTime": "December to March, June to August for snow",
+    "currency": "New Zealand dollar",
+    "language": "English, Maori",
+    "lat": -45.0312,
+    "lng": 168.6626,
+    "featured": false,
+    "images": ["/images/queenstown-1.jpg", "/images/queenstown-2.jpg", "/images/queenstown-3.jpg", "/images/queenstown-4.jpg", "/images/queenstown-5.jpg"],
+    "description": [
+      "Queenstown sits on Lake Wakatipu with the Remarkables behind it, and it has turned that setting into a business: bungee, jet boats, paragliding, skiing in winter.",
+      "You do not have to jump off anything. The Ben Lomond track is a serious half-day climb with a view over the whole lake, and the Routeburn and Greenstone tracks start an hour away.",
+      "Add a day for the wineries in Gibbston valley, and a day for Milford Sound if you can face the drive. Both are worth it."
+    ],
+    "highlights": [
+      "Ben Lomond track for the lake view",
+      "Jet boat through the Shotover canyon",
+      "Milford Sound day trip",
+      "Wine tasting in Gibbston valley",
+      "Skyline gondola and the luge at sunset"
+    ],
+    "itinerary": [
+      { "day": 1, "title": "Town and lake", "text": "Walk the waterfront, gondola up for sunset, dinner in town." },
+      { "day": 2, "title": "Ben Lomond", "text": "Early start on the track, the whole afternoon free to recover." },
+      { "day": 3, "title": "Shotover", "text": "Jet boat in the morning, wine tasting in Gibbston after lunch." },
+      { "day": 4, "title": "Milford Sound", "text": "Long day out to the fjord, boat cruise, back late." }
+    ]
+  }
+]
