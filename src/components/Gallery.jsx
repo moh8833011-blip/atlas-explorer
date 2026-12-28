@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Close, ChevronLeft, ChevronRight } from './Icons.jsx'
+import asset from '../lib/asset.js'
 
 export default function Gallery({ images, name }) {
   const [index, setIndex] = useState(null)
@@ -25,7 +26,7 @@ export default function Gallery({ images, name }) {
       <div className="gallery">
         {images.map((src, i) => (
           <button key={src} type="button" onClick={() => setIndex(i)} aria-label={`Open photo ${i + 1} of ${name}`}>
-            <img src={src} alt={`${name} ${i + 1}`} loading="lazy" />
+            <img src={asset(src)} alt={`${name} ${i + 1}`} loading="lazy" />
           </button>
         ))}
       </div>
@@ -46,7 +47,7 @@ export default function Gallery({ images, name }) {
           >
             <ChevronLeft />
           </button>
-          <img src={images[index]} alt={`${name} ${index + 1}`} onClick={(event) => event.stopPropagation()} />
+          <img src={asset(images[index])} alt={`${name} ${index + 1}`} onClick={(event) => event.stopPropagation()} />
           <button
             type="button"
             className="lightbox__nav lightbox__nav--next"

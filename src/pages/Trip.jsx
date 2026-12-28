@@ -5,6 +5,7 @@ import { useFavorites } from '../context/FavoritesContext.jsx'
 import { useToast } from '../context/ToastContext.jsx'
 import { EmptyState } from '../components/StatePanel.jsx'
 import { ArrowRight, Trash } from '../components/Icons.jsx'
+import asset from '../lib/asset.js'
 
 export default function Trip() {
   useDocumentTitle('My trip')
@@ -48,7 +49,7 @@ export default function Trip() {
           {!loading &&
             saved.map((item) => (
               <article key={item.slug} className="trip-item">
-                <img src={item.images[0]} alt={item.name} loading="lazy" />
+                <img src={asset(item.images[0])} alt={item.name} loading="lazy" />
                 <div>
                   <h3>
                     <Link to={`/destinations/${item.slug}`}>{item.name}</Link>

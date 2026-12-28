@@ -10,6 +10,7 @@ import Reveal from '../components/Reveal.jsx'
 import Rating from '../components/Rating.jsx'
 import { CardSkeletonGrid } from '../components/Skeletons.jsx'
 import { Check, Clock, Heart, MapPin, ArrowRight } from '../components/Icons.jsx'
+import asset from '../lib/asset.js'
 
 export default function DestinationDetail() {
   const { slug } = useParams()
@@ -75,7 +76,7 @@ export default function DestinationDetail() {
   return (
     <>
       <section className="detail-hero">
-        <img src={destination.images[0]} alt={`${destination.name}, ${destination.country}`} />
+        <img src={asset(destination.images[0])} alt={`${destination.name}, ${destination.country}`} />
         <div className="detail-hero__body container">
           <nav className="breadcrumbs" aria-label="Breadcrumb">
             <Link to="/">Home</Link>

@@ -8,6 +8,7 @@ import HeroSearch from '../components/HeroSearch.jsx'
 import Reveal from '../components/Reveal.jsx'
 import { CardSkeletonGrid } from '../components/Skeletons.jsx'
 import { ArrowRight, Check, Mail } from '../components/Icons.jsx'
+import asset from '../lib/asset.js'
 
 const categories = [
   { name: 'Beach', label: 'Beach & islands', image: '/images/bali-3.jpg', blurb: 'Warm water, slow mornings' },
@@ -75,7 +76,7 @@ export default function Home() {
     <>
       <section className="hero">
         <div className="hero__bg">
-          <img src="/images/cappadocia-1.jpg" alt="Balloons over the valleys of Cappadocia at sunrise" />
+          <img src={asset('/images/cappadocia-1.jpg')} alt="Balloons over the valleys of Cappadocia at sunrise" />
         </div>
         <div className="container hero__inner">
           <span className="hero__eyebrow">Curated travel · 12 destinations</span>
@@ -155,7 +156,7 @@ export default function Home() {
             {categories.map((category, index) => (
               <Reveal key={category.name} delay={index * 80}>
                 <Link to={`/explore?category=${encodeURIComponent(category.name)}`} className="tile">
-                  <img src={category.image} alt={category.label} loading="lazy" />
+                  <img src={asset(category.image)} alt={category.label} loading="lazy" />
                   <div className="tile__body">
                     <h3>{category.label}</h3>
                     <span>{category.blurb}</span>
@@ -190,7 +191,7 @@ export default function Home() {
       <section className="section section--tight">
         <div className="container">
           <Reveal className="cta">
-            <img src="/images/iceland-1.jpg" alt="" aria-hidden="true" />
+            <img src={asset('/images/iceland-1.jpg')} alt="" aria-hidden="true" />
             <h2>One letter a month. Only places we would go back to.</h2>
             <p>No sponsored lists, no affiliate padding. Unsubscribe in one click, and nothing is stored on a server.</p>
             <form className="subscribe" onSubmit={handleSubscribe}>

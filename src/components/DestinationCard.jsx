@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { MapPin, Clock } from './Icons.jsx'
 import Rating from './Rating.jsx'
 import FavoriteButton from './FavoriteButton.jsx'
+import asset from '../lib/asset.js'
 
 export default function DestinationCard({ destination }) {
   const { slug, name, country, images, tagline, price, duration, rating, reviews, region } = destination
@@ -9,7 +10,7 @@ export default function DestinationCard({ destination }) {
   return (
     <article className="card">
       <div className="card__media">
-        <img src={images[0]} alt={`${name}, ${country}`} loading="lazy" />
+        <img src={asset(images[0])} alt={`${name}, ${country}`} loading="lazy" />
         <span className="badge">{region}</span>
         <FavoriteButton slug={slug} name={name} />
       </div>
